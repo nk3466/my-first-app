@@ -11,8 +11,8 @@ jobs:
       - name: 저장소 체크아웃
         uses: actions/checkout@v4
 
-      - name: Docker 이미지 빌드
-        run: docker build -t my-first-app:${{ github.sha }} .
+      - name: React 이미지 빌드
+        run: docker build -t react-demo:${{ github.sha }} ./react-demo
 
       - name: 빌드된 이미지 확인
         run: docker images
